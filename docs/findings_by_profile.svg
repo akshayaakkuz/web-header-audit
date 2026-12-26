@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="614" height="264" viewBox="0 0 614 264" font-family="system-ui, sans-serif" font-size="13">
+<rect width="614" height="264" fill="#ffffff"/>
+<text x="12" y="20" font-size="14" font-weight="600" fill="#1f2328">Findings per example profile, by severity</text>
+<rect x="150" y="26" width="10" height="10" fill="#b3261e"/>
+<text x="164" y="35" fill="#1f2328" font-size="11">high</text>
+<rect x="220" y="26" width="10" height="10" fill="#e07b00"/>
+<text x="234" y="35" fill="#1f2328" font-size="11">medium</text>
+<rect x="290" y="26" width="10" height="10" fill="#c9a400"/>
+<text x="304" y="35" fill="#1f2328" font-size="11">low</text>
+<rect x="360" y="26" width="10" height="10" fill="#8a94a6"/>
+<text x="374" y="35" fill="#1f2328" font-size="11">info</text>
+<text x="142" y="59" text-anchor="end" fill="#1f2328">hardened</text>
+<text x="158" y="59" fill="#1f2328">A (100)</text>
+<text x="142" y="93" text-anchor="end" fill="#1f2328">csp-rollout</text>
+<rect x="150" y="78" width="22" height="22" fill="#e07b00"><title>csp-rollout: 1 medium</title></rect>
+<text x="161.0" y="93" text-anchor="middle" fill="#ffffff" font-size="11">1</text>
+<rect x="172" y="78" width="44" height="22" fill="#8a94a6"><title>csp-rollout: 2 info</title></rect>
+<text x="194.0" y="93" text-anchor="middle" fill="#ffffff" font-size="11">2</text>
+<text x="224" y="93" fill="#1f2328">B (90)</text>
+<text x="142" y="127" text-anchor="end" fill="#1f2328">json-api</text>
+<rect x="150" y="112" width="44" height="22" fill="#e07b00"><title>json-api: 2 medium</title></rect>
+<text x="172.0" y="127" text-anchor="middle" fill="#ffffff" font-size="11">2</text>
+<rect x="194" y="112" width="22" height="22" fill="#8a94a6"><title>json-api: 1 info</title></rect>
+<text x="205.0" y="127" text-anchor="middle" fill="#ffffff" font-size="11">1</text>
+<text x="224" y="127" fill="#1f2328">B (80)</text>
+<text x="142" y="161" text-anchor="end" fill="#1f2328">nginx-default</text>
+<rect x="150" y="146" width="66" height="22" fill="#e07b00"><title>nginx-default: 3 medium</title></rect>
+<text x="183.0" y="161" text-anchor="middle" fill="#ffffff" font-size="11">3</text>
+<rect x="216" y="146" width="66" height="22" fill="#c9a400"><title>nginx-default: 3 low</title></rect>
+<text x="249.0" y="161" text-anchor="middle" fill="#ffffff" font-size="11">3</text>
+<rect x="282" y="146" width="44" height="22" fill="#8a94a6"><title>nginx-default: 2 info</title></rect>
+<text x="304.0" y="161" text-anchor="middle" fill="#ffffff" font-size="11">2</text>
+<text x="334" y="161" fill="#1f2328">C (61)</text>
+<text x="142" y="195" text-anchor="end" fill="#1f2328">spa-behind-cdn</text>
+<rect x="150" y="180" width="44" height="22" fill="#b3261e"><title>spa-behind-cdn: 2 high</title></rect>
+<text x="172.0" y="195" text-anchor="middle" fill="#ffffff" font-size="11">2</text>
+<rect x="194" y="180" width="44" height="22" fill="#e07b00"><title>spa-behind-cdn: 2 medium</title></rect>
+<text x="216.0" y="195" text-anchor="middle" fill="#ffffff" font-size="11">2</text>
+<rect x="238" y="180" width="132" height="22" fill="#c9a400"><title>spa-behind-cdn: 6 low</title></rect>
+<text x="304.0" y="195" text-anchor="middle" fill="#ffffff" font-size="11">6</text>
+<rect x="370" y="180" width="132" height="22" fill="#8a94a6"><title>spa-behind-cdn: 6 info</title></rect>
+<text x="436.0" y="195" text-anchor="middle" fill="#ffffff" font-size="11">6</text>
+<text x="510" y="195" fill="#1f2328">F (22)</text>
+<text x="142" y="229" text-anchor="end" fill="#1f2328">legacy-php-app</text>
+<rect x="150" y="214" width="132" height="22" fill="#e07b00"><title>legacy-php-app: 6 medium</title></rect>
+<text x="216.0" y="229" text-anchor="middle" fill="#ffffff" font-size="11">6</text>
+<rect x="282" y="214" width="154" height="22" fill="#c9a400"><title>legacy-php-app: 7 low</title></rect>
+<text x="359.0" y="229" text-anchor="middle" fill="#ffffff" font-size="11">7</text>
+<rect x="436" y="214" width="88" height="22" fill="#8a94a6"><title>legacy-php-app: 4 info</title></rect>
+<text x="480.0" y="229" text-anchor="middle" fill="#ffffff" font-size="11">4</text>
+<text x="532" y="229" fill="#1f2328">F (19)</text>
+</svg>

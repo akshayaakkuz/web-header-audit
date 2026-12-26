@@ -1,0 +1,15 @@
+HTTP/1.1 301 Moved Permanently
+Server: Apache/2.4.41 (Ubuntu)
+Location: https://shop.example.test/
+Content-Type: text/html; charset=iso-8859-1
+
+HTTP/1.1 200 OK
+Server: Apache/2.4.41 (Ubuntu)
+X-Powered-By: PHP/7.4.3
+Set-Cookie: PHPSESSID=EXAMPLEVALUE; path=/
+Set-Cookie: lang=en; path=/; Max-Age=31536000
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+X-XSS-Protection: 1; mode=block
+X-Frame-Options: ALLOW-FROM https://partner.example.test
+Content-Type: text/html; charset=UTF-8
